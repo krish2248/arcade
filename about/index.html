@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Krish's Arcade</title>
+<meta name="description" content="Who makes these games, how they are built, and how they are funded.">
+<link rel="canonical" href="https://krish2248.github.io/arcade/about/">
+<link rel="icon" href="/arcade/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish's Arcade">
+<meta property="og:title" content="About — Krish's Arcade"><meta property="og:description" content="Who makes these games, how they are built, and how they are funded.">
+<meta property="og:url" content="https://krish2248.github.io/arcade/about/"><meta property="og:image" content="https://krish2248.github.io/arcade/og/arcade.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060f">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('arcade:theme'))||'neon'}catch{document.documentElement.dataset.theme='neon'}
+for(const t of['pageswap','pagereveal'])addEventListener(t,e=>{const v=e.viewTransition;if(v)for(const p of[v.ready,v.finished,v.updateCallbackDone])p&&p.catch(()=>{})})</script>
+<!-- /head -->
+</head>
+<body data-nav="about/">
+<main class="wrap narrow prose">
+  <h1>About the arcade</h1>
+  <p>I'm Krish, a developer studying in Germany. These are browser games I build and keep improving: every one runs entirely in your browser, works on a phone, and is open source.</p>
+  <h2>How it fits together</h2>
+  <p>Each game lives in its own repository and deploys on its own. They are all served from the same address, so your theme, sound setting and progress follow you from game to game — that's what this hub reads to show your streaks, XP and achievements.</p>
+  <h2>Built with</h2>
+  <ul>
+    <li>TypeScript and Vite, no frameworks; a shared design kit for themes, sound and progress.</li>
+    <li>Real game AI: a perfect Connect 4 solver (negamax with a transposition table), Monte Carlo tree search for Ultimate Tic-Tac-Toe, a pattern-learning bot for RPSLS.</li>
+    <li>3D dice with three.js and a physics engine; stories written in ink, the narrative scripting language.</li>
+    <li>Online play peer-to-peer over WebRTC — no account, just share a link.</li>
+  </ul>
+  <h2>Money</h2>
+  <p>No ads and no tracking today. If ads arrive later they will sit only on the home and leaderboard pages, never over a game, and only with your consent.</p>
+  <h2>Contact</h2>
+  <p>Bugs and ideas: open an issue on <a href="https://github.com/krish2248/arcade">GitHub</a>.</p>
+</main>
+<script type="module" src="/src/page.ts"></script>
+</body>
+</html>

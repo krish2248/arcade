@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaderboards — Krish's Arcade</title>
+<meta name="description" content="Your best results in every game of the arcade.">
+<link rel="canonical" href="https://krish2248.github.io/arcade/leaderboards/">
+<link rel="icon" href="/arcade/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish's Arcade">
+<meta property="og:title" content="Leaderboards — Krish's Arcade"><meta property="og:description" content="Your best results in every game of the arcade.">
+<meta property="og:url" content="https://krish2248.github.io/arcade/leaderboards/"><meta property="og:image" content="https://krish2248.github.io/arcade/og/arcade.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060f">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('arcade:theme'))||'neon'}catch{document.documentElement.dataset.theme='neon'}
+for(const t of['pageswap','pagereveal'])addEventListener(t,e=>{const v=e.viewTransition;if(v)for(const p of[v.ready,v.finished,v.updateCallbackDone])p&&p.catch(()=>{})})</script>
+<!-- /head -->
+</head>
+<body>
+<main class="wrap narrow">
+  <h1>Leaderboards</h1>
+  <section class="card pad"><h2>Your bests</h2><div class="tablewrap"><table id="mine" class="table"></table></div></section>
+  <section class="card pad"><h2>Global</h2><div id="global"></div></section>
+</main>
+<script type="module" src="/src/leaderboards.ts"></script>
+</body>
+</html>
