@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your profile — Krish's Arcade</title>
+<meta name="description" content="XP, level, achievements and stats across every game.">
+<link rel="canonical" href="https://krish2248.github.io/arcade/profile/">
+<link rel="icon" href="/arcade/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish's Arcade">
+<meta property="og:title" content="Your profile — Krish's Arcade"><meta property="og:description" content="XP, level, achievements and stats across every game.">
+<meta property="og:url" content="https://krish2248.github.io/arcade/profile/"><meta property="og:image" content="https://krish2248.github.io/arcade/og/arcade.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060f">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('arcade:theme'))||'neon'}catch{document.documentElement.dataset.theme='neon'}
+for(const t of['pageswap','pagereveal'])addEventListener(t,e=>{const v=e.viewTransition;if(v)for(const p of[v.ready,v.finished,v.updateCallbackDone])p&&p.catch(()=>{})})</script>
+<!-- /head -->
+</head>
+<body>
+<main class="wrap narrow">
+  <section class="card pad profile-head">
+    <span id="avatar" class="avatar" aria-hidden="true"></span>
+    <div class="who"><h1 id="name"></h1><p id="level"></p><div id="lvbar" class="bar" role="progressbar" aria-label="Progress to next level" aria-valuemin="0"></div><small id="lvnext"></small></div>
+  </section>
+  <section class="card pad">
+    <h2>Customise</h2>
+    <label class="field">Display name <input id="name-input" maxlength="24" autocomplete="nickname"></label>
+    <p class="label">Avatar</p><div id="avatars" class="avatars" role="group" aria-label="Choose an avatar"></div>
+  </section>
+  <section class="card pad"><h2>Achievements <small id="ach-count"></small></h2><ul id="achievements" class="achievements"></ul></section>
+  <section class="card pad"><h2>Stats</h2><div class="tablewrap"><table id="stats" class="table"></table></div><p class="muted" id="xp-rules"></p></section>
+  <section class="card pad"><h2>Account</h2><div id="account"></div>
+    <div class="row"><button class="btn" id="export" type="button">Export progress</button><label class="btn">Import progress<input id="import" type="file" accept="application/json" class="sr-only"></label></div>
+  </section>
+</main>
+<script type="module" src="/src/profile.ts"></script>
+</body>
+</html>

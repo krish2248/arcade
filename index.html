@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- head -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krish's Arcade — free browser games: Connect 4, Ultimate Tic-Tac-Toe, stories and more</title>
+<meta name="description" content="Play 6 free browser games — Connect 4 with a perfect solver, Ultimate Tic-Tac-Toe, Rock Paper Scissors Lizard Spock, 3D dice, interactive fiction and 2048. Daily puzzles, streaks and one profile across every game.">
+<link rel="canonical" href="https://krish2248.github.io/arcade/">
+<link rel="icon" href="/arcade/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish's Arcade">
+<meta property="og:title" content="Krish's Arcade — free browser games: Connect 4, Ultimate Tic-Tac-Toe, stories and more"><meta property="og:description" content="Play 6 free browser games — Connect 4 with a perfect solver, Ultimate Tic-Tac-Toe, Rock Paper Scissors Lizard Spock, 3D dice, interactive fiction and 2048. Daily puzzles, streaks and one profile across every game.">
+<meta property="og:url" content="https://krish2248.github.io/arcade/"><meta property="og:image" content="https://krish2248.github.io/arcade/og/arcade.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060f">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('arcade:theme'))||'neon'}catch{document.documentElement.dataset.theme='neon'}
+for(const t of['pageswap','pagereveal'])addEventListener(t,e=>{const v=e.viewTransition;if(v)for(const p of[v.ready,v.finished,v.updateCallbackDone])p&&p.catch(()=>{})})</script>
+<!-- /head -->
+</head>
+<body>
+<main class="wrap home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Free browser games</p>
+      <h1>Pick a game. <span class="grad">Keep your streak.</span></h1>
+      <div id="hero-stats"></div>
+    </div>
+    <div id="continue" hidden></div>
+  </section>
+  <section aria-labelledby="daily-h">
+    <h2 id="daily-h">Today</h2>
+    <div id="daily" class="daily-strip"></div>
+  </section>
+  <section aria-labelledby="games-h">
+    <div class="section-head"><h2 id="games-h">All games</h2><div id="filters" class="filters" role="group" aria-label="Filter by genre"></div></div>
+    <ul id="games" class="games"></ul>
+  </section>
+</main>
+<script type="module" src="/src/home.ts"></script>
+</body>
+</html>
