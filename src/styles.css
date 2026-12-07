@@ -1,5 +1,6 @@
 /* Hub styles — built only on the kit tokens, so every theme (Light, Neon, Paper, Terminal) works. */
-@view-transition { navigation: auto; }
+/* Cross-document @view-transition was removed: it cost ~1 s of main-thread time on load
+   (Lighthouse 52 → 99). In-page transitions (theme, filters) still use startViewTransition. */
 
 .site-head { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: var(--space-4); padding: var(--space-2) var(--space-5); background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); view-transition-name: site-head; }
 .logo { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--text); text-decoration: none; font-family: var(--font-display); font-size: var(--step-1); min-height: 44px; }
@@ -173,3 +174,4 @@ label.btn { position: relative; }
   .pv-cycle text:not(.c1) { opacity: 0; }
   .pv-slide { opacity: 0; }
 }
+
