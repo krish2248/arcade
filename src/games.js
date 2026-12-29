@@ -104,14 +104,14 @@ export const games = [
     id: 'text-adventure',
     progressId: 'text-adventure',
     name: 'Choicebound',
-    tagline: 'Interactive fiction: six original stories, dozens of endings, every choice remembered.',
+    tagline: 'Interactive fiction: seven original stories, dozens of endings, every choice remembered.',
     genre: 'Story',
     url: `${ORIGIN}/Text-Adventure-Game/`,
     repo: 'krish2248/Text-Adventure-Game',
     isNew: true,
     accent: '#c08bff',
     preview: 'story',
-    description: 'Choose-your-path interactive fiction in your browser: six original stories with many endings, a map of the paths you have taken, and saves.',
+    description: 'Choose-your-path interactive fiction in your browser: seven original stories with many endings, a map of the paths you have taken, and saves.',
     article: `
 <h2>How it works</h2>
 <p>Each story is told a few paragraphs at a time. At each turn you choose what to do; the story remembers what you chose, what you found and who trusts you, and later scenes change because of it. Most stories have between six and eleven endings — some easy to reach, some hidden behind a run of careful choices.</p>
@@ -147,13 +147,14 @@ export const games = [
   },
 ];
 
-export const stories = ['ashgrove', 'black-ledger', 'ember-crown', 'long-way-out', 'meridian', 'last-ferry'];
+export const stories = ['ashgrove', 'black-ledger', 'ember-crown', 'long-way-out', 'meridian', 'tasting-room', 'last-ferry'];
 export const storyNames = {
   ashgrove: 'The House on Ashgrove Lane',
   'black-ledger': 'Black Ledger',
   'ember-crown': 'The Ember Crown',
   'long-way-out': 'The Long Way Out',
   meridian: 'Meridian',
+  'tasting-room': 'The Tasting Room',
   'last-ferry': 'The Last Ferry',
 };
 export const SITE = `${ORIGIN}/arcade/`;
