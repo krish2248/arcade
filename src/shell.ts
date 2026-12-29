@@ -45,8 +45,8 @@ export function mountShell(active: string): void {
   pick.value = HUB_THEMES.some((t) => t.id === cur) ? cur : 'neon';
   pick.addEventListener('change', () => {
     const go = () => setTheme('arcade', pick.value);
-    const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-    if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go);
+    const d = document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void>; ready: Promise<void> } };
+    if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go).ready.catch(() => {}); // rejects when a newer transition replaces it
     else go();
     track('theme_changed', { theme: pick.value });
   });

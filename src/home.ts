@@ -83,8 +83,8 @@ filters.addEventListener('click', (e) => {
     filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     grid.querySelectorAll<HTMLElement>('.game').forEach((c) => (c.hidden = b.dataset.genre !== 'All' && c.dataset.genre !== b.dataset.genre));
   };
-  const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-  if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go);
+  const d = document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void>; ready: Promise<void> } };
+  if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go).ready.catch(() => {}); // rejects when a newer transition replaces it
   else go();
   sfx.tick();
 });
