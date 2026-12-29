@@ -32,7 +32,7 @@ export const games = [
     id: 'ultimate-tic-tac-toe',
     progressId: 'tic-tac-toe',
     name: 'Ultimate Tic-Tac-Toe',
-    tagline: 'Nine boards in one. The move you play decides where your opponent must go.',
+    tagline: 'Nine boards in one, with classic 3×3 a tap away.',
     genre: 'Strategy',
     url: `${ORIGIN}/Tic-Tac-Toe/`,
     repo: 'krish2248/Tic-Tac-Toe',
@@ -103,7 +103,7 @@ export const games = [
   {
     id: 'text-adventure',
     progressId: 'text-adventure',
-    name: 'Choicebound',
+    name: 'Fork & Lantern',
     tagline: 'Interactive fiction: seven original stories, dozens of endings, every choice remembered.',
     genre: 'Story',
     url: `${ORIGIN}/Text-Adventure-Game/`,

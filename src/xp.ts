@@ -54,6 +54,6 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'daily', name: 'Daily habit', how: 'Solve a daily puzzle', icon: '📅', done: (p) => Object.values(p).some((g) => g.dailyDone) },
   { id: 'streak3', name: 'On fire', how: 'Reach a 3-day daily streak', icon: '🔥', done: (p) => Object.values(p).some((g) => (g.streak ?? 0) >= 3) },
   { id: 'streak7', name: 'Unstoppable', how: 'Reach a 7-day daily streak', icon: '☄️', done: (p) => Object.values(p).some((g) => (g.streak ?? 0) >= 7) },
-  { id: 'story', name: 'Storyteller', how: 'Finish a Choicebound story', icon: '📖', done: (p) => /ending/.test(p['text-adventure']?.best ?? '') },
+  { id: 'story', name: 'Storyteller', how: 'Finish a Fork & Lantern story', icon: '📖', done: (p) => /ending/.test(p['text-adventure']?.best ?? '') },
   { id: 'random', name: 'Truly random', how: 'Score 80+ on the RPSLS randomness meter', icon: '🎲', done: (p) => Number(/(\d+)\/100/.exec(p.rpsls?.best ?? '')?.[1] ?? 0) >= 80 },
 ];

@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { games, SITE } from '../src/games.js';
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-export const THEME_BOOT = `<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('arcade:theme'))||'neon'}catch{document.documentElement.dataset.theme='neon'}
+export const THEME_BOOT = `<script>document.documentElement.dataset.theme='dark';try{var t=JSON.parse(localStorage.getItem('arcade:theme')||'null');if(['dark','light'].indexOf(t)>=0)document.documentElement.dataset.theme=t}catch(e){}
 for(const t of['pageswap','pagereveal'])addEventListener(t,e=>{const v=e.viewTransition;if(v)for(const p of[v.ready,v.finished,v.updateCallbackDone])p&&p.catch(()=>{})})</script>`;
 const head = ({ title, description, path, image = 'og/arcade.png', extra = '' }) => `<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,22 +17,22 @@ const head = ({ title, description, path, image = 'og/arcade.png', extra = '' })
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${SITE}${path}"><meta property="og:image" content="${SITE}${image}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#07060f">
+<meta name="theme-color" content="#0d0d0d">
 ${THEME_BOOT}${extra}`;
 
 function ogSvg(title, sub, accent) {
   const t = esc(title);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07060f"/><stop offset="1" stop-color="#1d1740"/></linearGradient></defs>
-<rect width="1200" height="630" fill="url(#g)"/><circle cx="1040" cy="120" r="260" fill="${accent}" opacity="0.18"/><circle cx="1100" cy="560" r="180" fill="#27e8ff" opacity="0.10"/>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d0d"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/><circle cx="1040" cy="120" r="260" fill="${accent}" opacity="0.18"/><circle cx="1100" cy="560" r="180" fill="#4caf70" opacity="0.10"/>
 <rect x="80" y="90" width="84" height="56" rx="16" fill="none" stroke="${accent}" stroke-width="8"/><circle cx="108" cy="118" r="8" fill="${accent}"/><path d="M134 118h18M143 109v18" stroke="${accent}" stroke-width="8" stroke-linecap="round"/>
-<text x="186" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#b9b0e0">Krish's Arcade</text>
-<text x="80" y="${t.length > 22 ? 330 : 350}" font-family="Segoe UI, Arial, sans-serif" font-size="${t.length > 22 ? 78 : 96}" font-weight="800" fill="#f2eeff">${t}</text>
-<text x="80" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#b9b0e0">${esc(sub)}</text>
+<text x="186" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#c4c4c4">Krish's Arcade</text>
+<text x="80" y="${t.length > 22 ? 330 : 350}" font-family="Segoe UI, Arial, sans-serif" font-size="${t.length > 22 ? 78 : 96}" font-weight="800" fill="#f0f0f0">${t}</text>
+<text x="80" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#c4c4c4">${esc(sub)}</text>
 <text x="80" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="${accent}">Free · in your browser · no sign-up</text></svg>`;
 }
 
 mkdirSync('public/og', { recursive: true });
-await sharp(Buffer.from(ogSvg("Krish's Arcade", `${games.length} free browser games, one place`, '#ff3fd1'))).png().toFile('public/og/arcade.png');
+await sharp(Buffer.from(ogSvg("Krish's Arcade", `${games.length} free browser games, one place`, '#4caf70'))).png().toFile('public/og/arcade.png');
 
 for (const g of games) {
   const dir = `play/${g.id}`;

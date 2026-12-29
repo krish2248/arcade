@@ -1,4 +1,4 @@
-/* Hub styles — built only on the kit tokens, so every theme (Light, Neon, Paper, Terminal) works. */
+/* Hub styles — built only on the kit tokens, so both themes (Dark, Light) works. */
 /* Cross-document @view-transition was removed: it cost ~1 s of main-thread time on load
    (Lighthouse 52 → 99). In-page transitions (theme, filters) still use startViewTransition. */
 
@@ -26,7 +26,6 @@ h2 { font-size: var(--step-2); }
 .hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-6); align-items: center; margin-bottom: var(--space-6); }
 .hero h1 { font-size: var(--step-4); line-height: 1.02; margin-bottom: var(--space-4); }
 .grad { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-[data-theme='terminal'] .grad { color: var(--accent-2); background: none; }
 .hint { color: var(--text-2); font-size: var(--step-1); max-width: 46ch; margin: 0; }
 .lvl { display: grid; grid-template-columns: auto 1fr; gap: var(--space-1) var(--space-3); align-items: center; padding: var(--space-3) var(--space-4); text-decoration: none; color: var(--text); max-width: 420px; }
 .lvl-badge { grid-row: span 2; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 800 var(--step-0) var(--font-display); box-shadow: var(--glow); }

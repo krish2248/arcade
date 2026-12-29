@@ -25,7 +25,7 @@ const NAV = [
 ] as const;
 
 export function mountShell(active: string): void {
-  initTheme('arcade', 'neon');
+  initTheme('arcade', 'dark');
   const header = document.createElement('header');
   header.className = 'site-head';
   header.innerHTML = `
@@ -41,8 +41,8 @@ export function mountShell(active: string): void {
     </div>`;
   document.body.prepend(header);
   const pick = header.querySelector<HTMLSelectElement>('#theme-pick')!;
-  const cur = document.documentElement.dataset.theme ?? 'neon';
-  pick.value = HUB_THEMES.some((t) => t.id === cur) ? cur : 'neon';
+  const cur = document.documentElement.dataset.theme ?? 'dark';
+  pick.value = HUB_THEMES.some((t) => t.id === cur) ? cur : 'dark';
   pick.addEventListener('change', () => {
     const go = () => setTheme('arcade', pick.value);
     const d = document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void>; ready: Promise<void> } };
