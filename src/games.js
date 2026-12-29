@@ -84,6 +84,7 @@ export const games = [
     genre: 'Tabletop tool',
     url: `${ORIGIN}/Dice/`,
     repo: 'krish2248/Dice',
+    daily: { label: 'Daily odds', hash: '#daily' },
     accent: '#7bd389',
     preview: 'dice',
     description: 'Roll 3D physics dice — d4, d6, d8, d10, d12, d20, d100 — with full dice notation like 4d6 drop lowest, exact probability charts and a fairness test.',

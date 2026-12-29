@@ -7,7 +7,7 @@ One home for all my browser games: Connect 4, Ultimate Tic-Tac-Toe, Rock Paper S
 ![Home page, Neon theme](docs/screenshot.png)
 
 ## Features
-- **Home:** game cards with animated previews, genre filter, "your best" per game, "continue where you left off", and a daily strip (Connect 4 puzzle, Ultimate TTT puzzle, story of the day) with streak flames.
+- **Home:** game cards with animated previews, genre filter, "your best" per game, "continue where you left off", and a daily strip (Connect 4 puzzle, Ultimate TTT puzzle, dice odds, story of the day) with streak flames.
 - **Play pages** (`/play/<game>/`): the game embedded full-size, full-screen button, and a real how-to-play / strategy article; per-page title, description, Open Graph image and `VideoGame` structured data.
 - **Profile:** XP and levels computed from every game's progress, 10 achievements, avatar and name, export/import of progress to move devices.
 - **Leaderboards:** your bests in every game. Global boards need accounts (not live).
